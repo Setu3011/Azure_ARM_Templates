@@ -1,0 +1,13 @@
+Deploy Resource Group with Tags and Location Locking --done
+Deploy Linux Virtual Machine with Custom Size and Admin User --done
+Deploy Windows Virtual Machine with Password Authentication --done
+Deploy Virtual Network with Multiple Subnets --done
+Deploy Network Security Group with Inbound and Outbound Rules --done
+Deploy Public IP Address with Static Allocation --done
+Deploy Network Interface Card Connected to VM and VNet --done
+Deploy Storage Account with Blob Container and Secure Access --done
+Deploy VM with Existing VNet, NSG, Public IP, and NIC --done
+Deploy Multi-VM Architecture in Same Virtual Network
+Deploy Availability Set with Multiple Virtual Machines
+Deploy Bastion Host for Secure VM Access
+Deploy Full Three-Tier Infrastructure (VNet + Subnets + NSG + NIC + VM + Storage + Public IP) --done

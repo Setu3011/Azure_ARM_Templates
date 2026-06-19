@@ -1,0 +1,26 @@
+---------Task1------------
+az deployment sub create   --name "task1-rg"   --location "Central India"   --template-file "task1.json"
+
+---------Task2------------
+az deployment group create --resource-group task2-rg --template-file task2.json
+
+-------Task3------------
+az deployment group create --resource-group task3-rg --template-file task3.json
+
+-------Task4------------
+az deployment group create --resource-group task4-rg --template-file task4.json
+
+-------Task5------------
+az deployment group create --resource-group task5-rg --template-file task5.json
+
+-------Task6------------
+az deployment group create --resource-group task6-rg --template-file task6.json
+
+-------Task7------------
+az deployment group create --resource-group task7-rg --template-file task7.json
+
+-------Task8------------
+az deployment group create --resource-group task8-rg --template-file task8.json
+
+------Task13---------
+az deployment group create --resource-group task13-rg --template-file task13.json
